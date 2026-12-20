@@ -1,4 +1,4 @@
-# Updated on 2026-12-19 08:44:05.045671
+# Updated on 2026-12-20 08:48:07.169051
 /ip firewall address-list add list=IP-Store address=134.65.77.140 comment=auto-store
 /ip firewall address-list add list=IP-Store address=143.204.1.14 comment=auto-store
 /ip firewall address-list add list=IP-Store address=143.204.1.27 comment=auto-store
@@ -6,8 +6,8 @@
 /ip firewall address-list add list=IP-Store address=143.204.1.97 comment=auto-store
 /ip firewall address-list add list=IP-Store address=147.139.163.15 comment=auto-store
 /ip firewall address-list add list=IP-Store address=15.232.118.153 comment=auto-store
-/ip firewall address-list add list=IP-Store address=15.232.49.225 comment=auto-store
 /ip firewall address-list add list=IP-Store address=15.233.38.221 comment=auto-store
+/ip firewall address-list add list=IP-Store address=16.78.122.244 comment=auto-store
 /ip firewall address-list add list=IP-Store address=43.152.108.21 comment=auto-store
 /ip firewall address-list add list=IP-Store address=47.246.165.115 comment=auto-store
 /ip firewall address-list add list=IP-Store address=47.246.165.182 comment=auto-store
